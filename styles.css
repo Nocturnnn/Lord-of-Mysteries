@@ -1016,7 +1016,10 @@ section[tabindex="-1"]:focus,
   align-items: stretch;
 }
 
-.arcana-picture { display: contents; }
+.arcana-picture {
+  display: block;
+  min-width: 0;
+}
 
 .arcana-image {
   width: 100%;
