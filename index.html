@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101418">
+    <meta name="description" content="Explore as cartas e os membros do Clube do Tarô de Lord of Mysteries.">
+    <title>Lord of Mysteries — Clube do Tarô</title>
+    <link rel="icon" href="assets/icone.png" type="image/png" sizes="48x48">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#clube-do-taro">Ir para o Clube do Tarô</a>
+
+    <main>
+      <section class="hero" id="inicio" aria-labelledby="hero-title" tabindex="-1">
+        <div class="hero-poster">
+          <picture class="hero-scenery">
+            <source media="(max-width: 579px) and (max-aspect-ratio: 4/5)" srcset="assets/cenario-serafim-retrato.webp" width="760" height="922">
+            <img src="assets/cenario-serafim.webp" alt="" width="1536" height="1024" fetchpriority="high" decoding="async">
+          </picture>
+          <div class="hero-frame" aria-hidden="true"></div>
+          <div class="hero-celestial" aria-hidden="true">
+            <span class="celestial-orbit"></span>
+            <span class="celestial-star celestial-star-north">✦</span>
+            <span class="celestial-star celestial-star-east">✧</span>
+            <span class="celestial-star celestial-star-west">✧</span>
+            <span class="celestial-eye"></span>
+          </div>
+          <div class="fog fog-distant" aria-hidden="true">
+            <picture>
+              <source media="(max-width: 839px)" srcset="assets/nevoa-distante-reduzida.webp" width="704" height="469">
+              <img src="assets/nevoa-distante.webp" alt="" width="1024" height="683" fetchpriority="low" decoding="async">
+            </picture>
+          </div>
+
+          <h1 class="hero-title" id="hero-title"><span>Lord of</span> <span>Mysteries</span></h1>
+
+          <div class="hero-portrait">
+            <div class="halo" aria-hidden="true"><span></span></div>
+            <picture>
+              <source media="(max-width: 839px)" srcset="assets/klein-moretti-reduzido.webp" width="884" height="948">
+              <img src="assets/klein-moretti.webp" alt="Klein Moretti de cartola, com o rosto voltado para cima" width="1211" height="1299" decoding="async">
+            </picture>
+          </div>
+
+          <div class="fog fog-front" aria-hidden="true">
+            <picture>
+              <source media="(max-width: 839px)" srcset="assets/nevoa-frente-reduzida.webp" width="704" height="469">
+              <img src="assets/nevoa-frente.webp" alt="" width="1024" height="683" fetchpriority="low" decoding="async">
+            </picture>
+          </div>
+          <div class="hero-veil" aria-hidden="true"></div>
+
+          <p class="hero-note hero-note-arcana"><span aria-hidden="true">✶</span> Arcano zero<br> O Louco</p>
+          <p class="hero-note hero-note-destiny">O destino<br> embaralha as cartas.</p>
+          <p class="hero-note hero-note-secrets">Toda carta guarda<br> um segredo.</p>
+
+          <a class="tarot" href="#klein-moretti" aria-labelledby="hero-card-label hero-card-name" aria-haspopup="dialog" aria-controls="arcano-detalhe">
+            <picture class="tarot-art">
+              <source type="image/avif" srcset="assets/arcano-o-louco.avif">
+              <img src="assets/arcano-o-louco.webp" alt="" width="512" height="768" fetchpriority="high" decoding="async">
+            </picture>
+            <span class="tarot-caption">
+              <span class="tarot-label" id="hero-card-label">O Louco</span>
+              <span class="tarot-name" id="hero-card-name">Klein Moretti</span>
+            </span>
+            <span class="tarot-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="hero-seal" href="#clube-do-taro" aria-label="Ir para o Clube do Tarô"><span aria-hidden="true">↓</span></a>
+
+          <div class="tarot-entrance" hidden>
+            <span class="tarot-halo" aria-hidden="true"><span></span></span>
+            <button class="tarot-preview" type="button" aria-label="Mover a carta O Louco para o canto do pôster">
+              <span class="tarot-preview-frame" aria-hidden="true"></span>
+              <span class="tarot-preview-arcana">Arcano 0</span>
+              <picture class="tarot-art">
+                <source type="image/avif" srcset="assets/arcano-o-louco.avif">
+                <img src="assets/arcano-o-louco.webp" alt="" width="512" height="768" decoding="async">
+              </picture>
+              <span class="tarot-caption">
+                <span class="tarot-label">O Louco</span>
+                <span class="tarot-preview-name">Klein Moretti</span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="club" id="clube-do-taro" aria-labelledby="club-title" tabindex="-1">
+        <div class="club-overture" aria-hidden="true">
+          <noscript class="deferred-art">
+            <picture>
+              <source media="(max-width: 579px)" srcset="assets/sala-do-taro-retrato.webp" width="820" height="820">
+              <img src="assets/sala-do-taro.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+            </picture>
+          </noscript>
+          <span class="club-astrolabe"></span>
+        </div>
+        <div class="club-inner">
+          <div class="club-intro">
+            <span class="club-crest" aria-hidden="true">✦</span>
+            <h2 id="club-title">Clube do Tarô</h2>
+            <p>Acima da névoa cinzenta, cada membro toma seu lugar à mesa sob o nome de um arcano.</p>
+          </div>
+          <ul class="club-grid">
+            <li id="klein-moretti" tabindex="-1">
+              <button class="club-card" type="button" aria-labelledby="label-o-louco" aria-describedby="member-o-louco" aria-haspopup="dialog" aria-controls="arcano-detalhe" data-member="Klein Moretti" data-description="Zhou Mingrui desperta como Klein Moretti em um mundo desconhecido. Acima da névoa cinzenta, adota o nome da carta zero do tarô e passa a presidir os encontros do Clube.">
+                <span class="club-card-art">
+                  <noscript class="deferred-art">
+                    <picture>
+                      <source type="image/avif" srcset="assets/arcano-o-louco.avif">
+                      <img src="assets/arcano-o-louco.webp" alt="Um viajante de cartola à beira de um precipício, diante da lua cheia." width="512" height="768" loading="lazy" decoding="async">
+                    </picture>
+                  </noscript>
+                </span>
+                <span class="club-card-caption">
+                  <span class="club-card-label" id="label-o-louco">O Louco</span>
+                  <span class="club-card-member" id="member-o-louco">Klein Moretti</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button class="club-card" type="button" aria-labelledby="label-a-justica" aria-describedby="member-a-justica" aria-haspopup="dialog" aria-controls="arcano-detalhe" data-member="Audrey Hall" data-description="Jovem da nobreza de Backlund, Audrey participa do primeiro encontro acima da névoa. Ela adota o nome Justiça e se interessa pelos mistérios do mundo oculto.">
+                <span class="club-card-art">
+                  <noscript class="deferred-art">
+                    <picture>
+                      <source type="image/avif" srcset="assets/arcano-a-justica.avif">
+                      <img src="assets/arcano-a-justica.webp" alt="Uma balança entre duas colunas de pedra." width="512" height="768" loading="lazy" decoding="async">
+                    </picture>
+                  </noscript>
+                </span>
+                <span class="club-card-caption">
+                  <span class="club-card-label" id="label-a-justica">A Justiça</span>
+                  <span class="club-card-member" id="member-a-justica">Audrey Hall</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button class="club-card" type="button" aria-labelledby="label-o-enforcado" aria-describedby="member-o-enforcado" aria-haspopup="dialog" aria-controls="arcano-detalhe" data-member="Alger Wilson" data-description="Marinheiro experiente, Alger traz ao Clube o que aprendeu no mar e entre os que conhecem o oculto. Ele participa dos primeiros encontros como o Enforcado.">
+                <span class="club-card-art">
+                  <noscript class="deferred-art">
+                    <picture>
+                      <source type="image/avif" srcset="assets/arcano-o-enforcado.avif">
+                      <img src="assets/arcano-o-enforcado.webp" alt="Uma figura de cabeça para baixo diante de um mar agitado." width="512" height="768" loading="lazy" decoding="async">
+                    </picture>
+                  </noscript>
+                </span>
+                <span class="club-card-caption">
+                  <span class="club-card-label" id="label-o-enforcado">O Enforcado</span>
+                  <span class="club-card-member" id="member-o-enforcado">Alger Wilson</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button class="club-card" type="button" aria-labelledby="label-o-sol" aria-describedby="member-o-sol" aria-haspopup="dialog" aria-controls="arcano-detalhe" data-member="Derrick Berg" data-description="Derrick vem da Cidade da Prata, uma comunidade cercada pela escuridão. Ele encontra no Clube um modo de conhecer o mundo além de sua cidade.">
+                <span class="club-card-art">
+                  <noscript class="deferred-art">
+                    <picture>
+                      <source type="image/avif" srcset="assets/arcano-o-sol.avif">
+                      <img src="assets/arcano-o-sol.webp" alt="Um sol radiante ilumina o portal de um jardim murado." width="512" height="768" loading="lazy" decoding="async">
+                    </picture>
+                  </noscript>
+                </span>
+                <span class="club-card-caption">
+                  <span class="club-card-label" id="label-o-sol">O Sol</span>
+                  <span class="club-card-member" id="member-o-sol">Derrick Berg</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button class="club-card" type="button" aria-labelledby="label-a-maga" aria-describedby="member-a-maga" aria-haspopup="dialog" aria-controls="arcano-detalhe" data-member="Fors Wall" data-description="Escritora em Backlund, Fors assume o nome da Maga ao ingressar no Clube do Tarô.">
+                <span class="club-card-art">
+                  <noscript class="deferred-art">
+                    <picture>
+                      <source type="image/avif" srcset="assets/arcano-a-maga.avif">
+                      <img src="assets/arcano-a-maga.webp" alt="Uma mulher lê diante de uma janela gótica." width="512" height="768" loading="lazy" decoding="async">
+                    </picture>
+                  </noscript>
+                </span>
+                <span class="club-card-caption">
+                  <span class="club-card-label" id="label-a-maga">A Maga</span>
+                  <span class="club-card-member" id="member-a-maga">Fors Wall</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button class="club-card" type="button" aria-labelledby="label-a-lua" aria-describedby="member-a-lua" aria-haspopup="dialog" aria-controls="arcano-detalhe" data-member="Emlyn White" data-description="Emlyn é um Sanguíneo que ocupa o lugar da Lua nos encontros do Clube do Tarô.">
+                <span class="club-card-art">
+                  <noscript class="deferred-art">
+                    <picture>
+                      <source type="image/avif" srcset="assets/arcano-a-lua.avif">
+                      <img src="assets/arcano-a-lua.webp" alt="Uma lua crescente paira sobre um caminho entre duas torres." width="512" height="768" loading="lazy" decoding="async">
+                    </picture>
+                  </noscript>
+                </span>
+                <span class="club-card-caption">
+                  <span class="club-card-label" id="label-a-lua">A Lua</span>
+                  <span class="club-card-member" id="member-a-lua">Emlyn White</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button class="club-card" type="button" aria-labelledby="label-a-eremita" aria-describedby="member-a-eremita" aria-haspopup="dialog" aria-controls="arcano-detalhe" data-member="Cattleya" data-description="Capitã conhecida por sua ligação com os mistérios do mar, Cattleya participa das reuniões como a Eremita.">
+                <span class="club-card-art">
+                  <noscript class="deferred-art">
+                    <picture>
+                      <source type="image/avif" srcset="assets/arcano-a-eremita.avif">
+                      <img src="assets/arcano-a-eremita.webp" alt="Uma viajante de capuz ergue um lampião no alto de um penhasco." width="512" height="768" loading="lazy" decoding="async">
+                    </picture>
+                  </noscript>
+                </span>
+                <span class="club-card-caption">
+                  <span class="club-card-label" id="label-a-eremita">A Eremita</span>
+                  <span class="club-card-member" id="member-a-eremita">Cattleya</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button class="club-card" type="button" aria-labelledby="label-a-estrela" aria-describedby="member-a-estrela" aria-haspopup="dialog" aria-controls="arcano-detalhe" data-member="Leonard Mitchell" data-description="Leonard conhece Klein em Tingen. Acima da névoa cinzenta, ele ocupa o lugar da Estrela.">
+                <span class="club-card-art">
+                  <noscript class="deferred-art">
+                    <picture>
+                      <source type="image/avif" srcset="assets/arcano-a-estrela.avif">
+                      <img src="assets/arcano-a-estrela.webp" alt="Uma estrela de oito pontas se reflete num lago diante de um observador." width="512" height="768" loading="lazy" decoding="async">
+                    </picture>
+                  </noscript>
+                </span>
+                <span class="club-card-caption">
+                  <span class="club-card-label" id="label-a-estrela">A Estrela</span>
+                  <span class="club-card-member" id="member-a-estrela">Leonard Mitchell</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button class="club-card" type="button" aria-labelledby="label-o-julgamento" aria-describedby="member-o-julgamento" aria-haspopup="dialog" aria-controls="arcano-detalhe" data-member="Xio Derecha" data-description="Caçadora de recompensas em Backlund, Xio assume o nome do Julgamento nas reuniões do Clube.">
+                <span class="club-card-art">
+                  <noscript class="deferred-art">
+                    <picture>
+                      <source type="image/avif" srcset="assets/arcano-o-julgamento.avif">
+                      <img src="assets/arcano-o-julgamento.webp" alt="Uma trombeta surge entre as nuvens diante de uma multidão." width="512" height="768" loading="lazy" decoding="async">
+                    </picture>
+                  </noscript>
+                </span>
+                <span class="club-card-caption">
+                  <span class="club-card-label" id="label-o-julgamento">O Julgamento</span>
+                  <span class="club-card-member" id="member-o-julgamento">Xio Derecha</span>
+                </span>
+              </button>
+            </li>
+            <li>
+              <button class="club-card" type="button" aria-labelledby="label-o-mundo" aria-describedby="member-o-mundo" aria-haspopup="dialog" aria-controls="arcano-detalhe" data-member="Gehrman Sparrow" data-description="Conhecido nos mares como caçador de piratas, Gehrman representa o Mundo no Clube do Tarô.">
+                <span class="club-card-art">
+                  <noscript class="deferred-art">
+                    <picture>
+                      <source type="image/avif" srcset="assets/arcano-o-mundo.avif">
+                      <img src="assets/arcano-o-mundo.webp" alt="Uma esfera armilar dourada cercada por ramos de louro." width="512" height="768" loading="lazy" decoding="async">
+                    </picture>
+                  </noscript>
+                </span>
+                <span class="club-card-caption">
+                  <span class="club-card-label" id="label-o-mundo">O Mundo</span>
+                  <span class="club-card-member" id="member-o-mundo">Gehrman Sparrow</span>
+                </span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="arcana-dialog" id="arcano-detalhe" aria-labelledby="arcana-member">
+      <div class="arcana-layout">
+        <picture class="arcana-picture">
+          <source type="image/avif" srcset="assets/arcano-o-louco.avif">
+          <img class="arcana-image" src="assets/arcano-o-louco.webp" width="512" height="768" loading="lazy" decoding="async" alt="">
+        </picture>
+        <div class="arcana-copy">
+          <form method="dialog" class="arcana-close">
+            <button type="submit" aria-label="Fechar carta" autofocus>×</button>
+          </form>
+          <p class="eyebrow" id="arcana-label"></p>
+          <h2 id="arcana-member"></h2>
+          <p class="arcana-description"></p>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <p>Lord of Mysteries · Site de fãs</p>
+      <a class="text-link" href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a>
+    </footer>
+  </body>
+</html>
